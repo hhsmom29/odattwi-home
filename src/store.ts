@@ -3,7 +3,7 @@ import {useEffect, useState} from 'react';
 import type {Category} from './posts';
 import saved from './saved-posts.json';
 
-// Claude 밖(Vercel 등)에서는 저장소 대신 saved-posts.json에 담긴 글을 보여 줍니다
+// Claude 밖(Cloudflare 등)에서는 저장소 대신 saved-posts.json에 담긴 글을 보여 줍니다
 const INSIDE = !!(window as unknown as {claude?: unknown}).claude;
 
 export type Block = {k: string; type: 'text' | 'photo' | 'video'; text?: string; id?: string};
